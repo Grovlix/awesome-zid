@@ -80,6 +80,7 @@ Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTIN
 
 ## AI & Automation | الذكاء الاصطناعي والأتمتة
 
+- [Store Guard](https://github.com/Yousofalali/store-guard) - Open-source AI-readiness audit for Zid storefronts: crawls a store, scores 10 categories from AI crawler access to product schema, and produces an Arabic RTL report with a SHA-256 attestation receipt.
 - [Zid AI Agent Skill](https://github.com/zidsa/zid-agent-skill) - Official skill that grounds coding agents in Zid OAuth and Merchant API patterns.
 - [Zid MCP Server](https://docs.zid.sa/our-custom-mcp-server-1363315m0) - Official MCP server for querying the Zid API documentation from AI-powered IDEs.
 
